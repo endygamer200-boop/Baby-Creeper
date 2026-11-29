@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="friendlycreepers"
+version="1.0.0"
+displayName="Friendly Creepers"
+description='''Los creepers no te atacan si llevas una manzana. Aliméntalos para criar creepers bebés domesticados.'''
+
+[[dependencies.friendlycreepers]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.friendlycreepers]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
